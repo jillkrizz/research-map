@@ -146,12 +146,12 @@ papers:
     year: 2023
     status: published
     venue: Scientific Reports
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:0EnyYjriUFMC
-    label: Impaired processing
-    sketch: sketches/kries2023acousticphonemic.svg
-    where: [TODO]
+    url: https://doi.org/10.1038/s41598-023-37624-w
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Acoustic and phonemic processing are understudied in aphasia, a language disorder that can affect different levels and modalities of language processing. For successful speech comprehension, processing of the speech envelope is necessary, which relates to amplitude changes over time (e.g., the rise times). Moreover, to identify speech sounds (i.e., phonemes), efficient processing of spectro-temporal changes as reflected in formant transitions is essential. Given the underrepresentation of aphasia studies on these aspects, we tested rise time processing and phoneme identification in 29 individuals with post-stroke aphasia and 23 healthy age-matched controls. We found significantly lower performance in the aphasia group than in the control group on both tasks, even when controlling for individual differences in hearing levels and cognitive functioning. Further, by conducting an individual deviance analysis, we found a low-level acoustic or phonemic processing impairment in 76% of individuals with aphasia. Additionally, we investigated whether this impairment would propagate to higher-level language processing and found that rise time processing predicts phonological processing performance in individuals with aphasia. These findings show that it is important to develop diagnostic and treatment tools that target low-level language processing mechanisms.
 
   - key: kries2023trackingaphasia
     title: "Exploring neural tracking of acoustic and linguistic speech representations in individuals with post-stroke aphasia"
@@ -160,12 +160,12 @@ papers:
     year: 2023
     status: published
     venue: Human Brain Mapping
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:IjCSPb-OGe4C
-    label: Tracking in aphasia
-    sketch: sketches/kries2023trackingaphasia.svg
-    where: [TODO]
+    url: https://doi.org/10.1002/hbm.26676
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Aphasia is a communication disorder that affects processing of language at different levels (e.g., acoustic, phonological, semantic). Recording brain activity via Electroencephalography while people listen to a continuous story allows to analyze brain responses to acoustic and linguistic properties of speech. When the neural activity aligns with these speech properties, it is referred to as neural tracking. Even though measuring neural tracking of speech may present an interesting approach to studying aphasia in an ecologically valid way, it has not yet been investigated in individuals with stroke-induced aphasia. Here, we explored processing of acoustic and linguistic speech representations in individuals with aphasia in the chronic phase after stroke and age-matched healthy controls. We found decreased neural tracking of acoustic speech representations (envelope and envelope onsets) in individuals with aphasia. In addition, word surprisal displayed decreased amplitudes in individuals with aphasia around 195 ms over frontal electrodes, although this effect was not corrected for multiple comparisons. These results show that there is potential to capture language processing impairments in individuals with aphasia by measuring neural tracking of continuous speech. However, more research is needed to validate these results. Nonetheless, this exploratory study shows that neural tracking of naturalistic, continuous speech presents a powerful approach to studying aphasia.
 
   - key: declercq2025trackingmarker
     title: "Neural tracking of natural speech: an effective marker for post-stroke aphasia"
@@ -174,12 +174,12 @@ papers:
     year: 2025
     status: published
     venue: Brain Communications
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:QIV2ME_5wuYC
-    label: Tracking as marker
-    sketch: sketches/declercq2025trackingmarker.svg
-    where: [TODO]
+    url: https://doi.org/10.1093/braincomms/fcaf095
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      After a stroke, approximately one-third of patients suffer from aphasia, a language disorder that impairs communication ability. Behavioural tests are the current standard to detect aphasia, but they are time-consuming, have limited ecological validity and require active patient cooperation. To address these limitations, we tested the potential of EEG-based neural envelope tracking of natural speech. The technique investigates the neural response to the temporal envelope of speech, which is critical for speech understanding by encompassing cues for detecting and segmenting linguistic units (e.g. phrases, words and phonemes). We recorded EEG from 26 individuals with aphasia in the chronic phase after stroke (>6 months post-stroke) and 22 healthy controls while they listened to a 25-min story. We quantified neural envelope tracking in a broadband frequency range as well as in the delta, theta, alpha, beta and gamma frequency bands using mutual information analyses. Besides group differences in neural tracking measures, we also tested its suitability for detecting aphasia at the individual level using a support vector machine classifier. We further investigated the reliability of neural envelope tracking and the required recording length for accurate aphasia detection. Our results showed that individuals with aphasia had decreased encoding of the envelope compared to controls in the broad, delta, theta and gamma bands, which aligns with the assumed role of these bands in auditory and linguistic processing of speech. Neural tracking in these frequency bands effectively captured aphasia at the individual level, with a classification accuracy of 83.33% and an area under the curve of 89.16%. Moreover, we demonstrated that high-accuracy detection of aphasia can be achieved in a time-efficient (5–7 min) and highly reliable manner (split-half reliability correlations between R = 0.61 and R = 0.96 across frequency bands). In this study, we identified specific neural response characteristics to natural speech that are impaired in individuals with aphasia, holding promise as a potential biomarker for the condition. Furthermore, we demonstrate that the neural tracking technique can discriminate aphasia from healthy controls at the individual level with high accuracy, and in a reliable and time-efficient manner. Our findings represent a significant advance towards more automated, objective and ecologically valid assessments of language impairments in aphasia.
 
   - key: mehraram2025networkalterations
     title: "EEG reveals brain network alterations in chronic aphasia during natural speech listening"
@@ -188,12 +188,12 @@ papers:
     year: 2025
     status: published
     venue: Scientific Reports
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:u5HHmVD_uO8C
-    label: Network alterations
-    sketch: sketches/mehraram2025networkalterations.svg
-    where: [TODO]
+    url: https://doi.org/10.1038/s41598-025-86192-8
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Aphasia is a common consequence of a stroke which affects language processing. In search of an objective biomarker for aphasia, we used EEG to investigate how functional network patterns in the cortex are affected in persons with post-stroke chronic aphasia (PWA) compared to healthy controls (HC) while they are listening to a story. EEG was recorded from 22 HC and 27 PWA while they listened to a 25-min-long story. Functional connectivity between scalp regions was measured with the weighted phase lag index. The Network-Based Statistics toolbox was used to detect altered network patterns and to investigate correlations with behavioural tests within the aphasia group. Differences in network geometry were assessed by means of graph theory and a targeted node-attack approach. Group-classification accuracy was obtained with a support vector machine classifier. PWA showed stronger inter-hemispheric connectivity compared to HC in the theta-band (4.5–7 Hz), whilst a weaker subnetwork emerged in the low-gamma band (30.5–49 Hz). Two subnetworks correlated with semantic fluency in PWA respectively in delta- (1–4 Hz) and low-gamma-bands. In the theta-band network, graph alterations in PWA emerged at both local and global level, whilst only local changes were found in the low-gamma-band network. Network metrics discriminated PWA and HC with AUC = 83%. Overall, we demonstrate the potential of EEG-network metrics for the development of informative biomarkers to assess natural speech processing in chronic aphasia. We hypothesize that the detected alterations reflect compensatory mechanisms associated with recovery.
 
   - key: mehraram2024functionalconnectivity
     title: "Functional connectivity of stimulus-evoked brain responses to natural speech in post-stroke aphasia"
@@ -202,40 +202,40 @@ papers:
     year: 2024
     status: published
     venue: Journal of Neural Engineering
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:MXK_kJrjxJIC
-    label: Functional connectivity
-    sketch: sketches/mehraram2024functionalconnectivity.svg
-    where: [TODO]
+    url: https://jillkries.com/wp-content/uploads/2026/09/BRAINCOM-2024-for_review.pdf
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Objective. One out of three stroke-patients develop language processing impairment known as aphasia. The need for ecological validity of the existing diagnostic tools motivates research on biomarkers, such as stimulus-evoked brain responses. With the aim of enhancing the physiological interpretation of the latter, we used EEG to investigate how functional brain network patterns associated with the neural response to natural speech are affected in persons with post-stroke chronic aphasia. Approach. EEG was recorded from 24 healthy controls and 40 persons with aphasia while they listened to a story. Stimulus-evoked brain responses at all scalp regions were measured as neural envelope tracking in the delta (0.5–4 Hz), theta (4–8 Hz) and low-gamma bands (30–49 Hz) using mutual information. Functional connectivity between neural-tracking signals was measured, and the Network-Based Statistics toolbox was used to: (1) assess the added value of the neural tracking vs EEG time series, (2) test between-group differences and (3) investigate any association with language performance in aphasia. Graph theory was also used to investigate topological alterations in aphasia. Main results. Functional connectivity was higher when assessed from neural tracking compared to EEG time series. Persons with aphasia showed weaker low-gamma-band left-hemispheric connectivity, and graph theory-based results showed a greater network segregation and higher region-specific node strength. Aphasia also exhibited a correlation between delta-band connectivity within the left pre-frontal region and language performance. Significance. We demonstrated the added value of combining brain connectomics with neural-tracking measurement when investigating natural speech processing in post-stroke aphasia. The higher sensitivity to language-related brain circuits of this approach favors its use as informative biomarker for the assessment of aphasia.
 
   - key: declercq2024envelopesubstrates
     title: "Neural substrates and behavioral relevance of speech envelope tracking: evidence from post-stroke aphasia"
     handle: Envelope Tracking Substrates in Aphasia
     authors: [P. De Clercq, J. Kries, J. Vanthornhout, R. Gerrits, T. Francart, TODO]
-    year: 2024
-    status: preprint
+    year: forthcoming
+    status: working
     venue: bioRxiv
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:KlAtU1dfN6UC
-    label: Envelope tracking
-    sketch: sketches/declercq2024envelopesubstrates.svg
-    where: [TODO]
+    url: https://www.biorxiv.org/content/early/2024/03/28/2024.03.26.586859
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Neural tracking of the low-frequency temporal envelope of speech has emerged as a prominent tool to investigate the neural mechanisms of natural speech processing in the brain. However, there is ongoing debate regarding the functional role of neural envelope tracking. In this context, our study aims to offer a novel perspective by investigating the critical brain areas and behavioral skills required for neural envelope tracking in aphasia, a language disorder characterized by impaired neural envelope tracking. We analyzed an EEG dataset of 39 individuals with post-stroke aphasia suffering a left-hemispheric stroke who listened to natural speech. Our analysis involved lesion mapping, where left lesioned brain voxels served as binary features to predict neural envelope tracking measures. We also examined the behavioral correlates of receptive language, naming, and auditory processing (via rise time discrimination task) skills. The lesion mapping analysis revealed that lesions in language areas, such as the middle temporal gyrus, supramarginal gyrus and angular gyrus, were associated with poorer neural envelope tracking. Additionally, neural tracking was related to auditory processing skills and language (receptive and naming) skills. However, the effects on language skills were less robust, possibly due to ceiling effects in the language scores. Our ﬁndings highlight the importance of central brain areas implicated in language understanding, extending beyond the primary auditory cortex, and emphasize the role of intact auditory processing and language abilities in effectively processing the temporal envelope of speech. Collectively, these ﬁndings underscore the signiﬁcance of neural envelope tracking beyond mere audibility and acoustic processes.
 
   - key: placeholder2026intune
-    title: "\"INTUNE\" open-source dataset: EEG data during natural speech listening in post-stroke aphasia and healthy older adults"
+    title: "INTUNE open-source dataset: EEG data during natural speech listening in post-stroke aphasia and healthy older adults"
     handle: INTUNE Open-Source Dataset
-    authors: [TODO]
-    year: 2026
-    status: in_prep
-    venue: In preparation
-    url: TODO
-    label: INTUNE dataset
-    sketch: sketches/placeholder2026intune.svg
-    where: [TODO]
+    authors: forthcoming
+    year: forthcoming
+    status: working
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Working paper
 
   # ============================================================
   # 3. Computational and machine learning approaches to language disorders
@@ -247,12 +247,12 @@ papers:
     year: 2024
     status: published
     venue: 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:3fE2CSJIrl8C
-    label: Deep learning detection
-    sketch: sketches/declercq2024deeplearningaphasia.svg
-    where: [TODO]
+    url: https://arxiv.org/pdf/2401.10291
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Aphasia, a language disorder primarily caused by a stroke, is traditionally diagnosed using behavioral language tests. However, these tests are time-consuming, require manual interpretation by trained clinicians, suffer from low ecological validity, and diagnosis can be biased by comorbid motor and cognitive problems present in aphasia. In this study, we introduce an automated screening tool for speech processing impairments in aphasia that relies on time-locked brain responses to speech, known as neural tracking, within a deep learning framework. We modeled electroencephalography (EEG) responses to acoustic, segmentation, and linguistic speech representations of a story using convolutional neural networks trained on a large sample of healthy participants, serving as a model for intact neural tracking of speech. Subsequently, we evaluated our models on an independent sample comprising 26 individuals with aphasia (IWA) and 22 healthy controls. Our results reveal decreased tracking of all speech representations in IWA. Utilizing a support vector machine classifier with neural tracking measures as input, we demonstrate high accuracy in aphasia detection at the individual level (85.42%) in a time-efficient manner (requiring 9 minutes of EEG data). Given its high robustness, time efficiency, and generalizability to unseen data, our approach holds significant promise for clinical applications.
 
   - key: roll2026tab
     title: "The text aphasia battery (TAB): A clinically-grounded benchmark for aphasia-like deficits in language models"
@@ -261,12 +261,12 @@ papers:
     year: 2026
     status: published
     venue: Proceedings of the 10th Workshop on Computational Linguistics and Clinical Psychology (CLPsych)
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:ZeXyd9-uunAC
-    label: Aphasia benchmark for LLMs
-    sketch: sketches/roll2026tab.svg
-    where: [TODO]
+    url: 10.18653/v1/2026.clpsych-1.27
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Large language models (LLMs) have emerged as a candidate ‘model organism’ for human language, offering an unprecedented opportunity to study the computational basis of linguistic disorders like aphasia. However, traditional clinical assessments are ill-suited for LLMs, as they presuppose human-like pragmatic pressures and probe cognitive processes not inherent to artificial architectures. We introduce the Text Aphasia Battery (TAB), a text-only benchmark adapted from the Quick Aphasia Battery (QAB) to assess aphasic-like deficits in LLMs. The TAB comprises four subtests: Connected Text, Word Comprehension, Sentence Comprehension, and Repetition. This paper details the TAB’s design, subtests, and scoring criteria. To facilitate large-scale use, we validate an automated evaluation protocol using Gemini 2.5 Flash, which achieves reliability comparable to expert human raters (prevalence-weighted Cohen’s k=0.255 for model–consensus agreement vs. 0.286 for human–human agreement). We release TAB as a clinically-grounded, scalable framework for analyzing language deficits in artificial systems.
 
   - key: roll2026artificialaphasias
     title: "Artificial Aphasias in Lesioned Language Models"
@@ -275,12 +275,12 @@ papers:
     year: 2026
     status: preprint
     venue: arXiv:2605.16222
-    url: https://arxiv.org/abs/2605.16222
-    label: Lesioned language models
-    sketch: sketches/roll2026artificialaphasias.svg
-    where: [TODO]
+    url: https://openreview.net/pdf?id=Xt1WIN9XQN
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Human aphasia motivates a detailed way to describe language-model failures: measure the kinds of errors that follow an intervention, rather than only its effect on accuracy or loss. We apply the previously released Text Aphasia Battery (TAB) to a weight-lesion sweep centered on five approximately 1B-parameter model variants, with 112,426 scored lesion-output records. TAB labels are operational descriptions of generated text, not clinical diagnoses. Attention- and feed-forward-targeted lesions produce a modest pooled profile shift (percentage points), with weak prediction of component class on held-out models and scorer-dependent individual label directions. Comparing the outputs with 6,000 AphasiaBank productions reveals substantial differences in label prevalence and co-occurrence, alongside partial, decoder-dependent overlap. The resulting framework profiles lesion-induced failures in the evaluated small models and makes the distinction between shared error labels and shared error organization empirically testable.
 
   # ============================================================
   # 4. Language processing in neurotypical children and children with developmental disorders
