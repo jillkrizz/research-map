@@ -27,334 +27,316 @@
 #   abstract  the abstract; its words decide which papers are linked
 #   image     optional: a picture for the card, e.g. images/placeholder2024nonresponse.png
 
-name: Alex Placeholder
-title: "Fictional example: Alex Placeholder's research map"
-intro: "A **MADE-UP** scholar with **MADE-UP** papers, coauthors and journals, to show what the map looks like."
+name: Jill Kries
+title: "Jill Kries' research map"
+intro: "postdoc at Stanford Psychology - cognitive computational neuroscience - speech and language processing "
 
 papers:
 
   # --- Survey methods ---------------------------------------------------------------------------
 
-  - key: placeholder2026satisficing
-    title: "Speeders and Straightliners: Detecting Satisficing in Online Panels"
-    handle: Detecting Satisficing in Online Panels
-    authors: [Alex Placeholder, A. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026satisficing
-    label: Speeders in panels
-    sketch: sketches/placeholder2026satisficing.svg
-    where: [United States, Germany]
-    abstract: >
-      Respondents in online panels often answer quickly and pick the same option down a grid. We
-      compare six ways to flag such satisficing respondents using response times, grid patterns and
-      attention checks across four online panels. Simple response-time cutoffs flag many careful
-      respondents, while a combined score recovers known low-effort answers best. Dropping flagged
-      respondents changes few substantive estimates but shrinks their variance.
-
-  - key: placeholder2025weighting
-    title: Weighting Online Panels to Election Benchmarks
-    authors: [Alex Placeholder, B. Coauthor]
-    year: 2025
-    posted: 2022
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2025weighting
-    label: Weighting panels
-    sketch: sketches/placeholder2025weighting.svg
-    where: [United States]
-    abstract: >
-      Online panels are cheap but their respondents differ from the population. We test whether
-      weighting online panels on past vote and turnout, in addition to demographics, brings survey
-      estimates closer to official election results. Weighting on past vote removes about half of the
-      remaining error in vote-share estimates, but it does little for questions unrelated to politics.
-
-  - key: placeholder2024nonresponse
-    title: "Who Answers? Nonresponse Bias in Telephone and Online Surveys"
-    handle: Nonresponse Bias in Phone and Online Surveys
-    authors: [Alex Placeholder, C. Coauthor, D. Coauthor]
-    year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024nonresponse
-    label: Who answers?
-    sketch: sketches/placeholder2024nonresponse.svg
-    where: [United States]
-    abstract: >
-      Falling response rates raise the worry that people who answer surveys differ from those who do
-      not. Linking a telephone survey and an online survey to a voter file, we measure nonresponse bias
-      directly. Respondents in both modes are more likely to have voted and to be interested in
-      politics; weighting on demographics removes little of this nonresponse bias.
-
-  - key: placeholder2023list
-    title: "Asking About Sensitive Topics: A Validation Study of List Experiments"
-    authors: [Alex Placeholder, E. Coauthor]
+  # ============================================================
+  # 1. Speech processing and other cognitive tasks in healthy populations
+  # ============================================================
+  - key: kries2023agingtracking
+    title: "Neural tracking of linguistic and acoustic speech representations decreases with advancing age"
+    handle: Neural Tracking Decreases with Age
+    authors: [J. Kries, M. Gillis, M. Vandermosten, T. Francart]
     year: 2023
-    posted: 2020
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2023list
-    label: List experiments
-    sketch: sketches/placeholder2023list.svg
-    where: [Brazil]
+    status: published
+    venue: NeuroImage
+    url: https://doi.org/10.1016/j.neuroimage.2022.119841
+    label:
+    sketch: 
+    where:
     abstract: >
-      List experiments let respondents report sensitive behavior without revealing their own answer.
-      We validate list experiments against official records of a sensitive behavior and find that they
-      reduce underreporting but add noise. We give guidance on design: the number of control items,
-      their correlation, and the sample size needed for useful estimates.
+      Background: Older adults process speech differently, but it is not yet clear how aging affects different levels of processing natural, continuous speech, both in terms of bottom-up acoustic analysis and top-down generation of linguistic-based predictions. We studied natural speech processing across the adult lifespan via electroencephalography (EEG) measurements of neural tracking. Goals: Our goals are to analyze the unique contribution of linguistic speech processing across the adult lifespan using natural speech, while controlling for the influence of acoustic processing. Moreover, we also studied acoustic processing across age. In particular, we focus on changes in spatial and temporal activation patterns in response to natural speech across the lifespan. Methods: 52 normal-hearing adults between 17 and 82 years of age listened to a naturally spoken story while the EEG signal was recorded. We investigated the effect of age on acoustic and linguistic processing of speech. Because age correlated with hearing capacity and measures of cognition, we investigated whether the observed age effect is mediated by these factors. Furthermore, we investigated whether there is an effect of age on hemisphere lateralization and on spatiotemporal patterns of the neural responses. Results: Our EEG results showed that linguistic speech processing declines with advancing age. Moreover, as age increased, the neural response latency to certain aspects of linguistic speech processing increased. Also acoustic neural tracking (NT) decreased with increasing age, which is at odds with the literature. In contrast to linguistic processing, older subjects showed shorter latencies for early acoustic responses to speech. No evidence was found for hemispheric lateralization in neither younger nor older adults during linguistic speech processing. Most of the observed aging effects on acoustic and linguistic processing were not explained by age-related decline in hearing capacity or cognition. However, our results suggest that the effect of decreasing linguistic neural tracking with advancing age at word-level is also partially due to an age-related decline in cognition than a robust effect of age. Conclusion: Spatial and temporal characteristics of the neural responses to continuous speech change across the adult lifespan for both acoustic and linguistic speech processing. These changes may be traces of structural and/or functional change that occurs with advancing age.
 
-  - key: placeholder2021mode
-    title: Mode Effects in Mixed-Mode Surveys
-    authors: [C. Coauthor, Alex Placeholder]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021mode
-    label: Mode effects
-    sketch: sketches/placeholder2021mode.svg
-    where: [Germany]
-    abstract: >
-      Many surveys now combine telephone, online and mail modes. Randomly assigning respondents to
-      modes, we separate mode effects on answers from differences in who responds in each mode. Mode
-      effects are large for sensitive questions and small for factual ones; online respondents give
-      fewer socially desirable answers.
-
-  - key: placeholder2019attention
-    title: Attention Checks and Data Quality in Online Surveys
-    authors: [Alex Placeholder]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019attention
-    label: Attention checks
-    sketch: sketches/placeholder2019attention.svg
-    where: [United States]
-    abstract: >
-      Attention checks are a common screen for careless respondents in online surveys. In three
-      experiments, failing an attention check predicts lower data quality, but excluding those who fail
-      changes the sample in ways that bias estimates. We recommend reporting results with and without
-      the exclusion rather than dropping respondents by default.
-
-  - key: placeholder2017panel
-    title: Panel Conditioning in Long-Running Political Surveys
-    authors: [Alex Placeholder, F. Coauthor]
-    year: 2017
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2017panel
-    label: Panel conditioning
-    sketch: sketches/placeholder2017panel.svg
-    where: [Germany]
-    abstract: >
-      Answering the same political questions repeatedly may change how panel members think and act.
-      Comparing fresh respondents with long-time members of a political panel, we find that panel
-      conditioning raises reported interest in politics and reported turnout, but not opinions on
-      policy questions.
-
-  - key: placeholder2015social
-    title: Social Desirability and Self-Reported Political Behavior
-    authors: [Alex Placeholder]
-    year: 2015
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2015social
-    label: Social desirability
-    sketch: sketches/placeholder2015social.svg
-    where: [United States, Brazil]
-    abstract: >
-      People overstate behavior they see as good citizenship. Using a question wording experiment, we
-      show that face-saving response options reduce reported turnout, reported donations and reported
-      attendance at political meetings, consistent with social desirability bias in self-reports.
-
-  # --- Elections and turnout ---------------------------------------------------------------------
-
-  - key: placeholder2026mail
-    title: Mail Voting and the Turnout of Young Voters
-    authors: [Alex Placeholder, G. Coauthor]
+  - key: ergin2026realtimecomprehension
+    title: "Measuring Naturalistic Speech Comprehension in Real Time"
+    handle: Real-Time Speech Comprehension
+    authors: [I. Ergin, J. Kries, S. Gupta, M. Papworth Burrel, L. Gwilliams]
     year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026mail
-    label: Mail voting
-    sketch: sketches/placeholder2026mail.svg
-    where: [United States]
+    status: published
+    venue: Behavior Research Methods
+    url: https://doi.org/10.3758/s13428-026-02941-1
+    label:
+    sketch:
+    where:
     abstract: >
-      Several states moved to sending every registered voter a mail ballot. Using the staggered
-      adoption of all-mail elections across counties and individual records from the voter file, we
-      estimate effects on turnout by age. Mail voting raises the turnout of young voters most, by about
-      four points, and the effect grows in later elections.
+      Speech comprehension has been described as an effortless and robust process; yet, in real-world contexts, it is common for a listener to misunderstand what was said or fail to derive meaning entirely. Typically, methods of measuring speech comprehension are applied ‘post hoc’ - that is, after the comprehension has happened. This approach fails to capture comprehension as it occurs, limiting the field’s understanding of the cognitive processes involved in real-time comprehension. To overcome these challenges, we designed and tested a novel method of measuring real-time speech comprehension during naturalistic listening. We built a slider device that synchronizes with experimental software and provides millisecond read-out. In three experiments, participants listened to audiobook segments while providing continuous comprehension ratings using the slider. To vary comprehension success, we presented speech segments at speed factors of 1–5 times faster than normal. We validated the time-resolved slider data against established speech comprehension assessment methods. Overall, our findings validate our novel time-resolved comprehension measure and demonstrate that it is possible to derive an online behavioral measure of real-time speech comprehension. We also confirmed numerous limitations of static post hoc assessments, including challenges with multiple-choice question design and the confounding of potential effects due to recency bias and comprehension for summarization. The measure proposed here overcomes the constraints of static post hoc assessments and can be effectively integrated with neuroimaging techniques, offering a valuable tool for future research on dynamic processes during naturalistic listening.
 
-  - key: placeholder2025registration
-    title: "Automatic Voter Registration: Who Joins the Rolls and Who Votes"
-    handle: Automatic Voter Registration
-    authors: [G. Coauthor, Alex Placeholder, H. Coauthor]
+  - key: placeholder2026comprehensionfailure
+    title: "The neural mechanisms of language comprehension failure"
+    handle: Language Comprehension Failure
+    authors: forthcoming
     year: forthcoming
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2025registration
-    label: Automatic registration
-    sketch: sketches/placeholder2025registration.svg
-    where: [United States]
-    abstract: >
-      Automatic voter registration adds people to the voter rolls when they visit a state agency. We
-      follow new registrants in the voter file and find that automatic registration adds many people
-      who would not have registered, but few of them vote in the next election. Turnout gains are
-      concentrated among young and recently moved residents.
-
-  - key: placeholder2024polling
-    title: Polling Place Closures and Turnout
-    authors: [Alex Placeholder, H. Coauthor]
-    year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024polling
-    label: Polling place closures
-    sketch: sketches/placeholder2024polling.svg
-    where: [United States]
-    abstract: >
-      Counties closed polling places after rules for oversight changed. Comparing voters whose polling
-      place closed with neighbors whose polling place stayed open, we find that a closure lowers
-      election day turnout by two points; mail voting makes up only part of the drop. Effects are
-      largest where the new polling place is far away.
-
-  - key: placeholder2022validated
-    title: "Overreporting Turnout: Evidence from Validated Vote in Surveys"
-    authors: [Alex Placeholder, D. Coauthor]
-    year: 2022
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2022validated
-    label: Overreported turnout
-    sketch: sketches/placeholder2022validated.svg
-    where: [United States, Germany, Brazil]
-    abstract: >
-      Surveys report turnout well above official figures. Matching respondents from three surveys to
-      the voter file, we separate overreporting from the higher turnout of people who take surveys.
-      Overreporting is most common among educated and politically interested respondents, so
-      self-reported turnout overstates the gap in turnout between groups.
-
-  - key: placeholder2020wait
-    title: Waiting Times at the Polls
-    authors: [H. Coauthor, Alex Placeholder]
-    year: 2020
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2020wait
-    label: Waiting to vote
-    sketch: sketches/placeholder2020wait.svg
-    where: [United States]
-    abstract: >
-      Long lines on election day may keep people from voting. Using smartphone location data from
-      polling places, we measure waiting times nationwide. Voters in poorer neighborhoods wait longer;
-      a long wait in one election lowers the chance a voter turns out in the next election.
-
-  - key: placeholder2018reminders
-    title: Do Text Message Reminders Raise Turnout?
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2018
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2018reminders
-    label: Text reminders
-    sketch: sketches/placeholder2018reminders.svg
-    where: [Brazil]
-    abstract: >
-      In a field experiment with half a million registered voters, we sent text message reminders
-      before a local election. Reminders raised turnout by less than one point overall, and more for
-      voters who had voted in the last local election. Reminders that named the polling place worked
-      best.
-
-  - key: placeholder2016local
-    title: Turnout in Local Elections
-    authors: [Alex Placeholder]
-    year: 2016
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2016local
-    label: Local elections
-    sketch: sketches/placeholder2016local.svg
-    where: [Germany]
-    abstract: >
-      Turnout in local elections is often below a quarter of registered voters. Using election
-      results from two thousand cities, we show that holding local elections on the same day as
-      national elections doubles turnout and makes local voters look more like the city's residents.
-
-  # --- Climate opinion -----------------------------------------------------------------------------
-
-  - key: placeholder2026heat
-    title: Heat Waves and Climate Change Concern
-    authors: [Alex Placeholder, I. Coauthor]
-    year: 2026
     status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026heat
-    label: Heat waves
-    sketch: sketches/placeholder2026heat.svg
-    where: [United States]
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
     abstract: >
-      Do people worry more about climate change after a local heat wave? Linking daily temperature
-      records to a large rolling survey, we find that concern about climate change rises after
-      unusually hot weeks and fades within a month. The rise is similar across party lines.
+      Working paper
 
-  - key: placeholder2025carbon
-    title: Framing a Carbon Tax
-    authors: [I. Coauthor, Alex Placeholder]
+  - key: correia2025speechmonitoring
+    title: "EEG reveals online monitoring mechanisms of speech production"
+    handle: Monitoring of Speech Production
+    authors: [J. M. Correia, J. Kries, L. Hausfeld, V. Gracco, M. Bonte]
     year: 2025
     status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2025carbon
-    label: Framing a carbon tax
-    sketch: sketches/placeholder2025carbon.svg
-    where: [United States, Germany, Brazil, India]
+    venue: bioRxiv
+    url: https://doi.org/10.1101/2025.03.01.640939
+    label:
+    sketch:
+    where:
     abstract: >
-      Support for a carbon tax depends on how it is described. In a survey experiment in four
-      countries, telling respondents that revenue is returned as a dividend raises support for a carbon
-      tax by ten points; mentioning climate change in the framing has little effect once the dividend
-      is described.
+      Speaking involves the orchestration of multiple speech muscles while actively monitoring sensory consequences through auditory and somatosensory feedback. A mistuned sensorimotor mechanism may disrupt the normal integration of motor and auditory brain systems in several developmental and acquired motor speech disorders, including stuttering, speech apraxia, speech sound disorders and dysarthria. Electroencephalography (EEG) provides a non-invasive measure of online neural activity with potential to assess (deficiencies in) sensorimotor integration during speech production. However, the relation between EEG and continuous speechoutput remains poorly characterized. Here, we investigate prediction of auditory speech output using multivariate EEG patterns under three levels of auditory masking. A decoding analysis was employed in combination with a lag-based approach that allowed studying predictions based on instantaneous EEG-speech relations, and their involvement in feedforward and feedback processes. For all masking conditions, we found consistent decoding in instantaneous lags and speech feedback lags, but not in feedforward lags. Furthermore, the level of auditory masking modulated decoding in both the instantaneous and feedback lags. Our results provide insights of neural monitoring during online speech production and offer a window to further study the dysfunction latent in motor speech disorders that may help in optimizing brain-informed therapies for speech fluency.
 
-  - key: placeholder2024weather
-    title: Extreme Weather and Vote Choice
-    authors: [Alex Placeholder, I. Coauthor, F. Coauthor]
-    year: 2024
-    posted: 2022
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024weather
-    label: Extreme weather
-    sketch: sketches/placeholder2024weather.svg
-    where: [Germany]
+  - key: placeholder2026opmauditory
+    title: "OPM-MEG for auditory neuroscience: A comparison with SQUID-MEG and EEG"
+    handle: OPM-MEG for Auditory Neuroscience
+    authors: forthcoming
+    year: forthcoming
+    status: working
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
     abstract: >
-      Floods and wildfires may change how people vote. Comparing election results in counties hit by
-      extreme weather with similar counties nearby, we find small gains for green parties after a
-      disaster and a drop in turnout where damage was severe. Effects fade by the following election.
+      Working paper
 
-  - key: placeholder2023trust
-    title: Trust in Scientists and Climate Policy Support
-    authors: [E. Coauthor, Alex Placeholder]
+  - key: placeholder2026opmvisual
+    title: "OPM-MEG shows better SNR and spatial precision than EEG and SQUID-MEG in a visual paradigm"
+    handle: OPM-MEG in a Visual Paradigm
+    authors: forthcoming
+    year: forthcoming
+    status: working
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
+    abstract: >
+      Working paper
+
+  # ============================================================
+  # 2. Neural and behavioral markers of post-stroke aphasia
+  # ============================================================
+  - key: kries2026phonemeagingaphasia
+    title: "The Spatio-Temporal Dynamics of Phoneme Encoding in Aging and Aphasia"
+    handle: Phoneme Encoding in Aging and Aphasia
+    authors: [J. Kries, M. Vandermosten, L. Gwilliams]
+    year: 2026
+    status: published
+    venue: Journal of Neuroscience
+    url: https://doi.org/10.1523/JNEUROSCI.1001-25.2025
+    label:
+    sketch:
+    where:
+    abstract: >
+      During successful language comprehension, speech sounds (phonemes) are encoded within a series of neural patterns that evolve over time. Here we tested whether these neural dynamics of speech encoding are altered for individuals with a language disorder. We recorded EEG responses from the human brains of 39 individuals with post-stroke aphasia (13♀/26♂) and 24 healthy age-matched controls (i.e., older adults; 8♀/16♂) during 25 min of natural story listening. We estimated the duration of phonetic feature encoding, speed of evolution across neural populations, and the spatial location of encoding over EEG sensors. First, we establish that phonetic features are robustly encoded in EEG responses of healthy older adults. Second, when comparing individuals with aphasia to healthy controls, we find significantly decreased phonetic encoding in the aphasic group after a shared initial processing pattern (0.08–0.25 s after phoneme onset). Phonetic features were less strongly encoded over left-lateralized electrodes in the aphasia group compared to controls, with no difference in speed of neural pattern evolution. Finally, we observed that healthy controls, but not individuals with aphasia, encode phonetic features longer when uncertainty about word identity is high, indicating that this mechanism—encoding phonetic information until word identity is resolved—is crucial for successful comprehension. Together, our results suggest that aphasia may entail failure to maintain lower-order information long enough to recognize lexical items.
+
+  - key: kries2023acousticphonemic
+    title: "Acoustic and phonemic processing are impaired in individuals with aphasia"
+    handle: Acoustic and Phonemic Processing in Aphasia
+    authors: [J. Kries, P. De Clercq, R. Lemmens, T. Francart, M. Vandermosten]
     year: 2023
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2023trust
-    label: Trust in scientists
-    sketch: sketches/placeholder2023trust.svg
-    where: [United States]
+    status: published
+    venue: Scientific Reports
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:0EnyYjriUFMC
+    label: Impaired processing
+    sketch: sketches/kries2023acousticphonemic.svg
+    where: [TODO]
     abstract: >
-      People who trust scientists support climate policy more. Using panel survey data, we show that
-      changes in trust in scientists predict later changes in support for climate policy, but not the
-      reverse. A survey experiment confirms that endorsements by scientists raise support among those
-      who trust scientists.
+      TODO
 
-  - key: placeholder2021local
-    title: Local Opposition to Wind Farms
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021local
-    label: Wind farms
-    sketch: sketches/placeholder2021local.svg
-    where: [Germany]
+  - key: kries2023trackingaphasia
+    title: "Exploring neural tracking of acoustic and linguistic speech representations in individuals with post-stroke aphasia"
+    handle: Neural Tracking in Post-Stroke Aphasia
+    authors: [J. Kries, P. De Clercq, M. Gillis, J. Vanthornhout, R. Lemmens, T. Francart, TODO]
+    year: 2023
+    status: published
+    venue: Human Brain Mapping
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:IjCSPb-OGe4C
+    label: Tracking in aphasia
+    sketch: sketches/kries2023trackingaphasia.svg
+    where: [TODO]
     abstract: >
-      Most people support renewable energy but some oppose projects near their homes. Surveying
-      residents before and after wind farms were built, we find that local opposition falls once the
-      wind farms operate, especially where residents share in the revenue.
+      TODO
 
-  - key: placeholder2019measuring
-    title: Measuring Climate Change Attitudes in Surveys
-    authors: [Alex Placeholder, C. Coauthor]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019measuring
-    label: Measuring attitudes
-    sketch: sketches/placeholder2019measuring.svg
-    where: [United States, India]
+  - key: declercq2025trackingmarker
+    title: "Neural tracking of natural speech: an effective marker for post-stroke aphasia"
+    handle: Neural Tracking as an Aphasia Marker
+    authors: [P. De Clercq, J. Kries, R. Mehraram, J. Vanthornhout, T. Francart, TODO]
+    year: 2025
+    status: published
+    venue: Brain Communications
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:QIV2ME_5wuYC
+    label: Tracking as marker
+    sketch: sketches/declercq2025trackingmarker.svg
+    where: [TODO]
     abstract: >
-      Survey questions about climate change differ widely in wording, which makes estimates hard to
-      compare. In a large question wording experiment, we show that measured concern about climate
-      change moves by up to twenty points with wording, and we propose a short battery of questions
-      that gives stable estimates across survey modes.
+      TODO
+
+  - key: mehraram2025networkalterations
+    title: "EEG reveals brain network alterations in chronic aphasia during natural speech listening"
+    handle: Brain Network Alterations in Chronic Aphasia
+    authors: [R. Mehraram, J. Kries, P. De Clercq, M. Vandermosten, T. Francart]
+    year: 2025
+    status: published
+    venue: Scientific Reports
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:u5HHmVD_uO8C
+    label: Network alterations
+    sketch: sketches/mehraram2025networkalterations.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: mehraram2024functionalconnectivity
+    title: "Functional connectivity of stimulus-evoked brain responses to natural speech in post-stroke aphasia"
+    handle: Functional Connectivity in Post-Stroke Aphasia
+    authors: [R. Mehraram, P. De Clercq, J. Kries, M. Vandermosten, T. Francart]
+    year: 2024
+    status: published
+    venue: Journal of Neural Engineering
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:MXK_kJrjxJIC
+    label: Functional connectivity
+    sketch: sketches/mehraram2024functionalconnectivity.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: declercq2024envelopesubstrates
+    title: "Neural substrates and behavioral relevance of speech envelope tracking: evidence from post-stroke aphasia"
+    handle: Envelope Tracking Substrates in Aphasia
+    authors: [P. De Clercq, J. Kries, J. Vanthornhout, R. Gerrits, T. Francart, TODO]
+    year: 2024
+    status: preprint
+    venue: bioRxiv
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:KlAtU1dfN6UC
+    label: Envelope tracking
+    sketch: sketches/declercq2024envelopesubstrates.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: placeholder2026intune
+    title: "\"INTUNE\" open-source dataset: EEG data during natural speech listening in post-stroke aphasia and healthy older adults"
+    handle: INTUNE Open-Source Dataset
+    authors: [TODO]
+    year: 2026
+    status: in_prep
+    venue: In preparation
+    url: TODO
+    label: INTUNE dataset
+    sketch: sketches/placeholder2026intune.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  # ============================================================
+  # 3. Computational and machine learning approaches to language disorders
+  # ============================================================
+  - key: declercq2024deeplearningaphasia
+    title: "Detecting Post-Stroke Aphasia Via Brain Responses to Speech in a Deep Learning Framework"
+    handle: Detecting Aphasia with Deep Learning
+    authors: [P. De Clercq, C. Puffay, J. Kries, H. Van Hamme, M. Vandermosten, TODO]
+    year: 2024
+    status: published
+    venue: 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:3fE2CSJIrl8C
+    label: Deep learning detection
+    sketch: sketches/declercq2024deeplearningaphasia.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: roll2026tab
+    title: "The text aphasia battery (TAB): A clinically-grounded benchmark for aphasia-like deficits in language models"
+    handle: Text Aphasia Battery (TAB)
+    authors: [N. Roll, J. Kries, F. Jin, C. Wang, A. M. Finley, M. Sumner, C. Shain, L. Gwilliams]
+    year: 2026
+    status: published
+    venue: Proceedings of the 10th Workshop on Computational Linguistics and Clinical Psychology (CLPsych)
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:ZeXyd9-uunAC
+    label: Aphasia benchmark for LLMs
+    sketch: sketches/roll2026tab.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: roll2026artificialaphasias
+    title: "Artificial Aphasias in Lesioned Language Models"
+    handle: Artificial Aphasias in Language Models
+    authors: [N. Roll, J. Kries, L. Gwilliams, C. Shain]
+    year: 2026
+    status: preprint
+    venue: arXiv:2605.16222
+    url: https://arxiv.org/abs/2605.16222
+    label: Lesioned language models
+    sketch: sketches/roll2026artificialaphasias.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  # ============================================================
+  # 4. Language processing in neurotypical children and children with developmental disorders
+  # ============================================================
+  - key: placeholder2026developingbrain
+    title: "Spatio-temporal Dynamics of Acoustic, Phonetic, and Lexical Speech Encoding in the Developing Brain"
+    handle: Speech Encoding in the Developing Brain
+    authors: [TODO]
+    year: 2026
+    status: in_prep
+    venue: In preparation
+    url: TODO
+    label: Developing brain
+    sketch: sketches/placeholder2026developingbrain.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: gillis2025dyslexiaphonemes
+    title: "Neural Phoneme Processing in Children with and without Dyslexia"
+    handle: Phoneme Processing in Dyslexia
+    authors: [M. Gillis, J. Kries, J. Wouters, L. Gwilliams, M. Vandermosten]
+    year: 2025
+    status: preprint
+    venue: bioRxiv
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:L8Ckcad2t8MC
+    label: Dyslexia phonemes
+    sketch: sketches/gillis2025dyslexiaphonemes.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: placeholder2026interictal
+    title: "The impact of interictal activity on speech processing in pediatric epilepsy"
+    handle: Interictal Activity and Speech Processing
+    authors: [TODO]
+    year: 2026
+    status: in_prep
+    venue: In preparation
+    url: TODO
+    label: Pediatric epilepsy
+    sketch: sketches/placeholder2026interictal.svg
+    where: [TODO]
+    abstract: >
+      TODO
+
+  - key: placeholder2026hierarchicalcoding
+    title: "Emergence of hierarchical dynamic coding in the developing brain"
+    handle: Hierarchical Dynamic Coding in Development
+    authors: [TODO]
+    year: 2026
+    status: in_prep
+    venue: In preparation
+    url: TODO
+    label: Hierarchical coding
+    sketch: sketches/placeholder2026hierarchicalcoding.svg
+    where: [TODO]
+    abstract: >
+      TODO
