@@ -288,55 +288,55 @@ papers:
   - key: placeholder2026developingbrain
     title: "Spatio-temporal Dynamics of Acoustic, Phonetic, and Lexical Speech Encoding in the Developing Brain"
     handle: Speech Encoding in the Developing Brain
-    authors: [TODO]
-    year: 2026
-    status: in_prep
-    venue: In preparation
-    url: TODO
-    label: Developing brain
-    sketch: sketches/placeholder2026developingbrain.svg
-    where: [TODO]
+    authors: forthcoming
+    year: forthcoming
+    status: working
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Working paper
 
   - key: gillis2025dyslexiaphonemes
     title: "Neural Phoneme Processing in Children with and without Dyslexia"
     handle: Phoneme Processing in Dyslexia
     authors: [M. Gillis, J. Kries, J. Wouters, L. Gwilliams, M. Vandermosten]
     year: 2025
-    status: preprint
+    status: working
     venue: bioRxiv
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qYgR5kpDKXcC&citation_for_view=qYgR5kpDKXcC:L8Ckcad2t8MC
-    label: Dyslexia phonemes
-    sketch: sketches/gillis2025dyslexiaphonemes.svg
-    where: [TODO]
+    url: https://doi.org/10.1101/2025.10.13.682108
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      This study investigates the neural dynamics of phoneme processing in 7-year-old children with and without dyslexia (25;9 ♂), using EEG recordings collected during continuous speech listening. By applying temporal generalization to phonetic descriptor decoding, we can disentangle whether potential phoneme processing deficits are due to the maintenance of phonemes in verbal short-term memory and/or inferred differences in phonetic processing speed, both of which are thought to be impaired in dyslexia. We investigated whether phonetic processing depends on the phoneme’s position or its lexical competition. Our results reveal two key findings that may help explain the challenges faced by children with dyslexia. First, these children exhibit reduced decoding accuracy for word-onset phonemes, suggesting disruptions in either predictive, word-level anticipatory mechanisms or in the intrinsic rhythmic processing aligned with word boundaries. Second, they exhibit increased decoding accuracy for non-onset phonemes with low lexical competition approximately 400 ms after phoneme onset. This pattern suggests that children with dyslexia retain linguistically less relevant sounds longer in verbal short-term memory and process them more slowly compared to their typical reading peers. Together, these findings suggest that dyslexia is characterized by altered phonetic encoding strategies, specifically inefficient prioritization of relevant phonological information. This work provides new insight into the neural mechanisms underlying phonological deficits and contributes to a deeper understanding of the cognitive basis of dyslexia.
 
   - key: placeholder2026interictal
     title: "The impact of interictal activity on speech processing in pediatric epilepsy"
     handle: Interictal Activity and Speech Processing
-    authors: [TODO]
-    year: 2026
-    status: in_prep
-    venue: In preparation
-    url: TODO
-    label: Pediatric epilepsy
-    sketch: sketches/placeholder2026interictal.svg
-    where: [TODO]
+    authors: forthcoming
+    year: forthcoming
+    status: working
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Working paper
 
   - key: placeholder2026hierarchicalcoding
     title: "Emergence of hierarchical dynamic coding in the developing brain"
     handle: Hierarchical Dynamic Coding in Development
-    authors: [TODO]
-    year: 2026
-    status: in_prep
-    venue: In preparation
-    url: TODO
-    label: Hierarchical coding
-    sketch: sketches/placeholder2026hierarchicalcoding.svg
-    where: [TODO]
+    authors: forthcoming
+    year: forthcoming
+    status: working
+    venue: Working paper
+    url: Working paper
+    label:
+    sketch:
+    where:
     abstract: >
-      TODO
+      Working paper
