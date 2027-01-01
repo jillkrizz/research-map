@@ -28,18 +28,18 @@ layout: bubbles
 timeline: switch
 
 themes:
-  - name: Survey methods
+  - name: Speech processing and other cognitive tasks in healthy populations
     color: '#0b4f6c'
-    papers: [placeholder2026satisficing, placeholder2025weighting, placeholder2024nonresponse, placeholder2023list,
-             placeholder2021mode, placeholder2019attention, placeholder2017panel, placeholder2015social]
-  - name: Elections and turnout
+    papers: [kries2023agingtracking, ergin2026realtimecomprehension, placeholder2026comprehensionfailure, correia2025speechmonitoring, placeholder2026opmauditory, placeholder2026opmvisual]
+  - name: Neural and behavioral markers of post-stroke aphasia
     color: '#5f8a3a'
-    papers: [placeholder2026mail, placeholder2025registration, placeholder2024polling, placeholder2022validated,
-             placeholder2020wait, placeholder2018reminders, placeholder2016local]
-  - name: Climate opinion
+    papers: [kries2026phonemeagingaphasia, kries2023acousticphonemic, kries2023trackingaphasia, declercq2025trackingmarker, mehraram2025networkalterations, mehraram2024functionalconnectivity, declercq2024envelopesubstrates, placeholder2026intune]
+  - name: AI and machine learning approaches to language disorders
     color: '#c2563f'
-    papers: [placeholder2026heat, placeholder2025carbon, placeholder2024weather, placeholder2023trust, placeholder2021local,
-             placeholder2019measuring]
+    papers: [declercq2024deeplearningaphasia, roll2026tab, roll2026artificialaphasias]
+  - name: Language processing in neurotypical children and children with developmental disorders
+    color: '#c2563f'
+    papers: [placeholder2026developingbrain, gillis2025dyslexiaphonemes, placeholder2026interictal, placeholder2026hierarchicalcoding]
 
 # Links come from the words papers share. Better: links made by reading the papers, listed with their
 # reasons in a file of their own (see "Links from reading" in README.md). Then drop cut:, add: and ignore_words:.
@@ -49,11 +49,11 @@ themes:
 #
 # cut: links to leave out, because two papers share words but not a topic
 cut:
-  - [placeholder2018reminders, placeholder2021local]      # both say "local", nothing more
+  - []      # both say "local", nothing more
 
 # add: links to add, because two papers belong together though their words differ: [paper, paper, why]
 add:
-  - [placeholder2017panel, placeholder2022validated, measuring turnout in surveys]
+  - []
 
 # ignore_words: words so common in your field that they say nothing about topic
-ignore_words: [survey, surveys, respondents, effects, people]
+ignore_words: []
